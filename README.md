@@ -1,4 +1,3 @@
-
 <!-- ==================== ANIMATED HEADER BANNER ==================== -->
 
 <div align="center">
@@ -32,64 +31,49 @@ I enjoy working across frontend, backend, databases, and AI integration to turn 
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2>
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="26">
-About Me
-</h2>
+## 👨‍💻 About Me
+
+I'm **Pranav**, a B.Tech Computer Science student (**Data Science & AI**) who likes taking an idea all the way from the interface to the database to the AI layer.
+
+> 🚀 **Currently building [Pranav AI](#-featured-projects)**, a multi-agent portfolio assistant powered by LangGraph, RAG and Qdrant.
 
 <table>
 <tr>
-<td width="55%" valign="top">
-
-<ul>
-<li>🎓 <b>BTech Computer Science</b> student specializing in <b>Data Science & AI</b>.</li>
-<li>💻 Interested in <b>Full-Stack Development</b> and <b>AI Engineering</b>.</li>
-<li>⚛️ Building modern web applications using <b>React, Next.js and TypeScript</b>.</li>
-<li>⚙️ Developing backend services using <b>Node.js, Express.js and Python FastAPI</b>.</li>
-<li>🤖 Exploring <b>LLMs, RAG pipelines, vector databases and multi-agent systems</b>.</li>
-<li>🗄️ Working with <b>MongoDB, MySQL, PostgreSQL and Prisma</b>.</li>
-<li>🧠 Practicing <b>Data Structures & Algorithms using C++</b>.</li>
-<li>🔍 Interested in <b>backend architecture, API design</b> and intelligent application development.</li>
-<li>🚀 Looking for opportunities to contribute to real-world projects and grow as a developer.</li>
-</ul>
-
+<td width="50%" valign="top">
+<h3>🌐 Full-Stack</h3>
+Modern web apps with <b>React, Next.js and TypeScript</b>, backed by <b>Node.js, Express and FastAPI</b>.
 </td>
-
-<td width="45%" valign="top">
-
-<h3>💻 Developer Profile</h3>
-
-<p>
-<b>const pranav = {</b><br/><br/>
-
-&nbsp;&nbsp;role: "Full-Stack & AI Engineer",<br/>
-&nbsp;&nbsp;degree: "B.Tech CSE (DS & AI)",<br/><br/>
-
-&nbsp;&nbsp;frontend: [<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"React", "Next.js", "TypeScript"<br/>
-&nbsp;&nbsp;],<br/><br/>
-
-&nbsp;&nbsp;backend: [<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"Node.js", "Express.js", "FastAPI"<br/>
-&nbsp;&nbsp;],<br/><br/>
-
-&nbsp;&nbsp;databases: [<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"PostgreSQL", "MySQL", "MongoDB"<br/>
-&nbsp;&nbsp;],<br/><br/>
-
-&nbsp;&nbsp;ai: [<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"LangGraph", "RAG", "Qdrant", "Groq"<br/>
-&nbsp;&nbsp;],<br/><br/>
-
-&nbsp;&nbsp;dsa: "C++",<br/>
-&nbsp;&nbsp;status: "Building Pranav AI 🚀"<br/><br/>
-
-<b>};</b>
-</p>
-
+<td width="50%" valign="top">
+<h3>🤖 AI Engineering</h3>
+Exploring <b>LLMs, RAG pipelines, vector databases</b> and <b>multi-agent systems</b>.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🗄️ Data & Architecture</h3>
+Working with <b>PostgreSQL, MySQL, MongoDB and Prisma</b>, with a keen interest in <b>API design</b>.
+</td>
+<td width="50%" valign="top">
+<h3>🧠 Problem Solving</h3>
+Practicing <b>Data Structures & Algorithms in C++</b>, one pattern at a time.
 </td>
 </tr>
 </table>
+
+```typescript
+const pranav = {
+  role:     "Full-Stack & AI Engineer",
+  degree:   "B.Tech CSE (DS & AI)",
+  frontend: ["React", "Next.js", "TypeScript"],
+  backend:  ["Node.js", "Express.js", "FastAPI"],
+  data:     ["PostgreSQL", "MySQL", "MongoDB"],
+  ai:       ["LangGraph", "RAG", "Qdrant", "Groq"],
+  dsa:      "C++",
+  status:   "Building Pranav AI 🚀",
+};
+```
+
+💼 **Open to opportunities** to contribute to real-world projects and grow as a developer. [Let's connect →](https://www.linkedin.com/in/pranav-sharma-654886396/)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -105,19 +89,16 @@ About Me
 <h3>🌐 Frontend Development</h3>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Technologies"/>
 </td>
-
 <td align="center" width="50%">
 <h3>⚙️ Backend Development</h3>
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend Technologies"/>
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 <h3>🗄️ Databases & ORM</h3>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma" alt="Databases and ORM"/>
 </td>
-
 <td align="center" width="50%">
 <h3>🔧 Programming & Developer Tools</h3>
 <img src="https://skillicons.dev/icons?i=cpp,c,git,github,vscode,docker,postman,npm" alt="Programming Languages and Tools"/>
