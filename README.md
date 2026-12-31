@@ -29,12 +29,18 @@
 <!-- ANIMATED GRADIENT DIVIDER -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
+
 <!-- ==================== ABOUT ME ==================== -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="26"> About Me
+<h2>
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="26">
+  About Me
+</h2>
 
 <table>
   <tr>
+    <!-- LEFT COLUMN: ABOUT ME -->
     <td width="55%" valign="top">
+
       <ul>
         <li>🎓 <b>BTech Computer Science</b> student specializing in <b>Data Science & AI</b>.</li>
         <li>💻 Interested in <b>Full-Stack Development</b> and <b>AI Engineering</b>.</li>
@@ -46,25 +52,58 @@
         <li>🔍 Interested in <b>backend architecture, API design</b> and intelligent application development.</li>
         <li>🚀 Looking for opportunities to contribute to real-world projects and grow as a developer.</li>
       </ul>
+
     </td>
+
+    <!-- RIGHT COLUMN: DEVELOPER PROFILE -->
     <td width="45%" valign="top">
-      ```typescript
-      const pranav = {
-        role: "Full-Stack & AI Engineer",
-        degree: "B.Tech CSE (DS & AI)",
-        frontend: ["React", "Next.js", "TS"],
-        backend: ["Node.js", "FastAPI"],
-        databases: ["PostgreSQL", "MySQL", "MongoDB"],
-        ai: ["LangGraph", "RAG", "Qdrant", "Groq"],
-        dsa: "C++",
-        status: "Building Pranav AI 🚀"
-      };
-      ```
+
+      <h3>💻 Developer Profile</h3>
+
+      <pre>
+const pranav = {
+  role: "Full-Stack & AI Engineer",
+  degree: "B.Tech CSE (DS & AI)",
+
+  frontend: [
+    "React",
+    "Next.js",
+    "TypeScript"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "FastAPI"
+  ],
+
+  databases: [
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB"
+  ],
+
+  ai: [
+    "LangGraph",
+    "RAG",
+    "Qdrant",
+    "Groq"
+  ],
+
+  dsa: "C++",
+
+  status: "Building Pranav AI 🚀"
+};
+      </pre>
+
     </td>
   </tr>
 </table>
 
+<br/>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 
 <!-- ==================== TECH STACK ==================== -->
 ## 🛠️ Tech Stack
